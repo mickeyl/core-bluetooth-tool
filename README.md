@@ -25,6 +25,7 @@ mint install mickeyl/core-bluetooth-tool
 
 ```sh
 brew tap mickeyl/formulae
+brew trust mickeyl/formulae
 brew install core-bluetooth-tool
 ```
 
